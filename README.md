@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/d63c07f8-4733-4335-8d4c-70808650185b" width="250" align="right" alt="My Profile Pictureee" />
+
 <div width=100%>
   <h2>Hello World 👋</h2>
   
@@ -7,13 +9,9 @@
       <a href=https://real-nox.github.io/Portfolio/>Portfolio</a> · <a href=https://linkedin.com/in/rayane-sirri>LinkedIn</a>
     </p>
   </div>
-  <h3>🗃️ Main Projects</h3>
-  -> <a href=https://github.com/real-nox/Parlons>Parlons :</a> <span> Writing practicing application</span><br>
-  -> <a href=https://github.com/real-nox/Storely>Storely :</a> <span> E-commerce web app</span><br>
-  -> <a href=https://github.com/real-nox/ChatAPP>Chatty :</a> <span> Real-time messaging web app</span><br>
-  -> <a href=https://github.com/real-nox/Student-Web>Student-Web :</a> <span> Student management system</span><br>
-  -> <a href=https://github.com/real-nox/Mini-Media>Mini-Media :</a> <span> Social platform</span><br>
-  -> <a href=https://github.com/real-nox/Sparks>Sparks :</a> <span> Custom Discord bot</span><br>
+
+## My Projects
+[Project list!](./MyProjects.md)
   <h3>📦 Tech Stack</h3>
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
