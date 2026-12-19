@@ -1,30 +1,67 @@
+
+# Hello World 👋
+
 <img src="https://github.com/user-attachments/assets/d63c07f8-4733-4335-8d4c-70808650185b" width="250" align="right" alt="My Profile Pictureee" />
 
-<div width=100%>
-  <h2>Hello World 👋</h2>
-  
-  <p>Software Engineer Student at <a href=https://est.uit.ac.ma/>EST Kénitra</a>, Morocco.<br>I build full-stack apps, discord.js bots. I enjoy turning ideas into working products.</p>
-  <div>
-    <p align="center">
-      <a href=https://real-nox.github.io/Portfolio/>Portfolio</a> · <a href=https://linkedin.com/in/rayane-sirri>LinkedIn</a>
-    </p>
-  </div>
+```js
+const rayane = {
+  role: "Software Engineering Student",
+  school: "EST Kénitra 🎓",
+  location: "Morocco 🇲🇦",
+  focus: ["Full-Stack Apps"],
+  motto: "Turning ideas into working products 🚀",
+};
+```
 
-## My Projects
-[Project list!](./MyProjects.md)
-  <h3>📦 Tech Stack</h3>
+- 🎓 Studying at [**EST Kénitra**](https://est.uit.ac.ma/)
+- 🛠️ Building full-stack apps and Discord bots
+- 💡 Happiest when an idea becomes something people can actually use
+- 📫 Reach me on [LinkedIn](https://linkedin.com/in/rayane-sirri)
 
+## 🚀 Projects
+ 
+> Things I've built, shipped and broken along the way.
+ 
+<div align="center">
+  <a href="./MyProjects.md"><img src="https://img.shields.io/badge/Browse%20my%20projects-%E2%86%92-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="Project list" /></a>
+</div>
+ 
+---
+
+## 📦 Tech Stack
+ 
+**Languages**
+ 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+ 
+**Frontend**
+ 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+ 
+**Databases & Backend Services**
+ 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) 
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=real-nox&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=real-nox&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=real-nox&theme=highcontrast&hide_border=false" alt="GitHub streak" />
 </div>
+ 
+<br>
+ 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="footer" width="100%" />
+</div>
+ 
