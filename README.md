@@ -59,7 +59,7 @@ const rayane = {
 ## 📊 GitHub Stats
  
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=real-nox&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=real-nox&layout=compact&langs_count=6&theme=highcontrast" alt="Top languages" />
   <img height="170" src="https://streak-stats.demolab.com?user=real-nox&theme=highcontrast&hide_border=false" alt="GitHub streak" />
 </div>
  
